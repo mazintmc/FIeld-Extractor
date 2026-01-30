@@ -1,0 +1,8 @@
+Report.pdf
+xc.pdf
+SPHF
+outputs/
+JSON_OUTPUTS/
+pso.py
+__pycache__
+app/__pycache__
